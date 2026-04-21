@@ -22,7 +22,6 @@ public class Main {
                 .fg(gp.getPunctuationColor()).a(gp.getPunctuation())
                 .reset()
         );
-
         AnsiConsole.systemUninstall();
     }
 }
